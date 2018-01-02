@@ -1,2 +1,4 @@
 .vagrant/
 .idea/
+config.bat
+node_modules
